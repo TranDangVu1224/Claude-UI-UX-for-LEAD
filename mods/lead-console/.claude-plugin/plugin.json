@@ -1,0 +1,7 @@
+{
+  "name": "lead-console",
+  "version": "0.1.0",
+  "description": "Console tùy chỉnh giao diện và theo dõi tiến trình của Claude",
+  "types": "./types/index.d.ts",
+  "author": { "name": "TranDangVu1224" }
+}

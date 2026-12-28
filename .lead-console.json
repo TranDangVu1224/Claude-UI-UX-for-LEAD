@@ -1,0 +1,10 @@
+{
+  "config": {
+    "theme": "default",
+    "accent": null,
+    "band": true,
+    "status": true,
+    "toast": true
+  },
+  "ideas": []
+}
